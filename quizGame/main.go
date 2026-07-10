@@ -73,7 +73,7 @@ func main() {
 
 	router.HandleFunc("/ws/join", websocketHandler.JoinGameSocket)
 
-	log.Println("Server started on my fuckinn port 8080")
-	log.Fatal(http.ListenAndServe(":8080", enableCORS(router)))
+	log.Println("Server started on port " + port)
+	log.Fatal(http.ListenAndServe(":"+port, enableCORS(router)))
 
 }

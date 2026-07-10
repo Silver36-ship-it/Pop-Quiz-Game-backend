@@ -103,7 +103,6 @@ func (service *gameService) JoinGame(gameCode string, playerName string) (*model
 	}
 
 	return playerData, nil
-
 }
 
 func (service *gameService) SendNextQuestion(gameCode string) error {

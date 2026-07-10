@@ -30,6 +30,7 @@ func (answerHub *AnswerHub) GetAnswers(gameCode string) map[string]string {
 		answers[key] = value
 	}
 	return answers
+
 }
 func (answerHub *AnswerHub) ClearAnswers(gameCode string) {
 	answerHub.mu.Lock()
